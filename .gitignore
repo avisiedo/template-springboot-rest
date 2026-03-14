@@ -1,0 +1,9 @@
+# Ignore by default
+**/*
+
+!.gitignore
+!README.md
+!LICENSE
+!pom.xml
+!src
+!src/**/*
